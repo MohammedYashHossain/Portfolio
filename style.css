@@ -1276,3 +1276,14 @@ p {
  .volleyball-feature .life-copy { padding: 24px; }
  .court-stats { margin: 20px 0; }
 }
+
+.photo-open { display:block; width:100%; padding:0; cursor:zoom-in; }
+.photo-open img { display:block; }
+#photo-viewer { width:fit-content; max-width:94vw; max-height:94dvh; border:1px solid #454545; padding:8px; background:#181818; color:white; border-radius:10px; }
+#photo-viewer::backdrop { background:#000d; }
+.expanded-photo { display:block; max-width:88vw; max-height:76dvh; width:auto; height:auto; object-fit:contain; margin:auto; }
+.photo-close { position:absolute; right:14px; top:14px; width:40px; height:40px; background:#111e; border-radius:50%; font-size:24px; }
+.photo-toolbar { display:flex; gap:12px; align-items:center; justify-content:space-between; padding:4px; text-align:center; }
+.photo-toolbar button { width:44px; height:44px; font-size:22px; }
+.blend span:last-child,.blend:is(:hover,:focus-visible) span:first-child { display:none; }
+.blend:is(:hover,:focus-visible) span:last-child { display:inline; }

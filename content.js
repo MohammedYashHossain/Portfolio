@@ -216,7 +216,11 @@ const portfolio = {
         "Java",
         "TypeScript",
         "JavaScript",
-        "SQL"
+        "SQL",
+        "Lua",
+        "Dart",
+        "HTML",
+        "CSS"
       ]
     },
     {
@@ -227,7 +231,9 @@ const portfolio = {
         "Pandas",
         "NumPy",
         "Matplotlib",
-        "PySpark"
+        "PySpark",
+        "Streamlit",
+        "ARIMA"
       ]
     },
     {
@@ -238,7 +244,11 @@ const portfolio = {
         "Node.js",
         "Express.js",
         "REST APIs",
-        "Flutter"
+        "Flutter",
+        "Tailwind CSS",
+        "Chart.js",
+        "EmailJS",
+        "OpenAI API"
       ]
     },
     {
@@ -249,7 +259,8 @@ const portfolio = {
         "AWS",
         "MySQL",
         "ROS",
-        "Figma"
+        "Figma",
+        "Blender"
       ]
     },
     {
@@ -259,7 +270,9 @@ const portfolio = {
         "Computer Vision",
         "Data Structures",
         "Algorithms",
-        "Systems Design"
+        "Systems Design",
+        "Object-Oriented Programming",
+        "IoT"
       ]
     },
     {
@@ -268,6 +281,17 @@ const portfolio = {
         "Data Structures & Algorithms",
         "Machine Learning",
         "Probability & Statistics"
+      ]
+    },
+    {
+      "title": "Game development",
+      "items": [
+        "Roblox",
+        "Pygame",
+        "Canvas API",
+        "UI Design",
+        "Game Mechanics",
+        "Game Economy"
       ]
     }
   ],
