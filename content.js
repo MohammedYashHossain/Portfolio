@@ -132,6 +132,7 @@ const portfolio = {
       "type": "Roblox Game · Game Design + Economy",
       "description": "Helped code and launch Lasso for Eggs, a Roblox simulator with a simple upgrade loop: throw your lasso to reach eggs, collect better pets, and use their boosts to earn more in-game cash for the next round. Worked across Lua scripting, Blender, UI design, and game mechanics. The game has welcomed 300+ players. We also ran in-game ads, which returned 25% per 1,000 ad views.",
       "tags": [
+        "Roblox",
         "Lua",
         "Blender",
         "UI Design",
