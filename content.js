@@ -272,7 +272,13 @@ const portfolio = {
         "Algorithms",
         "Systems Design",
         "Object-Oriented Programming",
-        "IoT"
+        "IoT",
+        "Roblox",
+        "Pygame",
+        "Canvas API",
+        "UI Design",
+        "Game Mechanics",
+        "Game Economy"
       ]
     },
     {
@@ -281,17 +287,6 @@ const portfolio = {
         "Data Structures & Algorithms",
         "Machine Learning",
         "Probability & Statistics"
-      ]
-    },
-    {
-      "title": "Game development",
-      "items": [
-        "Roblox",
-        "Pygame",
-        "Canvas API",
-        "UI Design",
-        "Game Mechanics",
-        "Game Economy"
       ]
     }
   ],
